@@ -8,3 +8,6 @@
 * PHP 5 : 5.6.25 -> 5.6.31 (is latest version)
 * PHP 7 : 7.0.10 -> 7.0.22 (is latest version)
 * MySQL : 5.7.14
+## Special thanks
+* [Startimes Forum](http://www.startimes.com/f.aspx?t=36993500)
+  * Neorm : supervision programming department
